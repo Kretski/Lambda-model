@@ -1,0 +1,13 @@
+{
+  "m": -21,
+  "frequency_hz": [
+    13.574754896642222,
+    -0.04926797933843497
+  ],
+  "r_sp": 0.01389395388318059,
+  "r_B": 0.0373,
+  "p_star_real": 139.2910913173197,
+  "p_star_imag": -40.122523019725136,
+  "H_p_star_abs": 0.0,
+  "method": "Audit-only copy of production radial continuation. Only endpoint value changed from p(0)=0 to the nonzero Hamiltonian root p_star. Production solver untouched."
+}

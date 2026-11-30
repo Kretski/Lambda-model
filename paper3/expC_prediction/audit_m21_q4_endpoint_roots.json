@@ -1,0 +1,93 @@
+{
+  "m": -21,
+  "frequency_hz": [
+    13.574754896642222,
+    -0.04926797933843497
+  ],
+  "r_sp": 0.01389395388318059,
+  "p_observed_limit_estimate": [
+    139.25896560211567,
+    -40.001782765909546
+  ],
+  "H_at_p_zero": 87.72427877054908,
+  "tests": [
+    {
+      "initial_guess": [
+        139.25896560211567,
+        -40.001782765909546
+      ],
+      "success": true,
+      "root_real": 139.2910913173197,
+      "root_imag": -40.122523019725136,
+      "root_abs": 144.95456175587668,
+      "H_abs": 0.0,
+      "distance_from_p0": 144.95456175587668,
+      "distance_from_observed_limit": 0.12494106798336829
+    },
+    {
+      "initial_guess": [
+        -139.25896560211567,
+        40.001782765909546
+      ],
+      "success": true,
+      "root_real": -139.29109131731772,
+      "root_imag": 40.12252301972572,
+      "root_abs": 144.95456175587495,
+      "H_abs": 3.63800656256145e-12,
+      "distance_from_p0": 144.95456175587495,
+      "distance_from_observed_limit": 289.8448526150664
+    },
+    {
+      "initial_guess": [
+        69.62948280105783,
+        -20.000891382954773
+      ],
+      "success": true,
+      "root_real": 139.29109131732105,
+      "root_imag": -40.122523019725435,
+      "root_abs": 144.95456175587807,
+      "H_abs": 8.029132914089132e-13,
+      "distance_from_p0": 144.95456175587807,
+      "distance_from_observed_limit": 0.12494106798400018
+    },
+    {
+      "initial_guess": [
+        208.8884484031735,
+        -60.002674148864315
+      ],
+      "success": true,
+      "root_real": 139.2910913173188,
+      "root_imag": -40.122523019725385,
+      "root_abs": 144.9545617558759,
+      "H_abs": 1.4210854715202004e-14,
+      "distance_from_p0": 144.9545617558759,
+      "distance_from_observed_limit": 0.12494106798337477
+    },
+    {
+      "initial_guess": [
+        100.0,
+        0.0
+      ],
+      "success": true,
+      "root_real": 139.29109131732068,
+      "root_imag": -40.122523019724895,
+      "root_abs": 144.95456175587756,
+      "H_abs": 4.973799150320701e-14,
+      "distance_from_p0": 144.95456175587756,
+      "distance_from_observed_limit": 0.12494106798338331
+    },
+    {
+      "initial_guess": [
+        150.0,
+        -50.0
+      ],
+      "success": true,
+      "root_real": 139.2910913173207,
+      "root_imag": -40.12252301972484,
+      "root_abs": 144.9545617558776,
+      "H_abs": 1.4210854715202004e-14,
+      "distance_from_p0": 144.9545617558776,
+      "distance_from_observed_limit": 0.12494106798333568
+    }
+  ]
+}
